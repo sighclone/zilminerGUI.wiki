@@ -1,15 +1,24 @@
 # Welcome to the zilminerGUI wiki!
 
-zilminerGUI is a simple visual interface for the original zilminer (developed by Durian Stall @[DurianStallSingapore](github.com/DurianStallSingapore)).<br>
-zilminerGUI generates, remembers, and executes the necessary batch script files for zilminer. You are required to provide the batch file for your secondary miner if you want to use dual mining mode.
+zilminerGUI is a simple visual interface for the original [zilminer](github.com/DurianStallSingapore/Zilminer).<br>
+zilminerGUI generates, remembers, and executes the necessary batch script files for zilminer. You are required to provide the batch file for your secondary miner if you want to use dual mining mode. zilminerGUI is exclusively for Windows.<br>
 
-For any issues, please raise your query in the [issues section](https://github.com/sighclone/zilminerGUI/issues).<br>
+## Known issues: <br>
+1. `Just-In-Time error`: On some systems, when you are in, say, single mining mode and yet click "Switch to single mining", you might see a popup title "JIT error" (or something similar). You can ignore this message and click on "continue". <br>
+2. `Fixed window size and position`: The window size and position can't be changed, if there is demand for this feature I will implement it later.<br>
+3. `Runtime error`: Although quite rare on newer machines, if you get a runtime error, please download and install [Microsoft DOTNET](https://dotnet.microsoft.com/) Framework 5.0 on your device.
+
+## Excepted errors:
+1. `zilminer-specific errors`: zilminerGUI will NOT verify if the details you have entered are valid, the details you enter are merely  passed on to zilminer, as is.
+2. `alt-miner errors`: zilminerGUI needs your .bat (batch script file) that you use for mining the other coin in dual mining mode. Again, this is directly passed on to zilminer, as is, with no interference by zilminerGUI.
+
+For any other issues, feel free to raise your query in the [issues section](https://github.com/sighclone/zilminerGUI/issues).<br>
 
 ```diff
-!- CAUTION: zilminerGUI does not verify your details, make sure you've entered them correctly!
+!- NOTE: all files in this repository are protected by the GNU GPLv3 license.
 ```
-
-## Donations
+<br><br>
+### Donations
 
 **ZIL** - 
 
