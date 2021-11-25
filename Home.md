@@ -2,6 +2,7 @@
 
 zilminerGUI is a simple visual interface for the original [zilminer](github.com/DurianStallSingapore/Zilminer).<br>
 zilminerGUI runs zilminer with your desired inputs, while also having the ability to remember your details, i.e, after you have given your details and ran the program once, from the next time on you can run zilminer directly with one click. You are required to provide the batch file for your secondary miner if you want to use dual mining mode. zilminerGUI is exclusively for Windows, for now.<br>
+Use the [`User Manual`](https://github.com/sighclone/zilminerGUI/wiki/User-Manual) for usage guidance.
 
 ## Known issues (and fixes): <br>
 1. `Runtime error`: Although quite rare on newer machines, if you get a runtime error, please download and install [Microsoft DOTNET](https://dotnet.microsoft.com/) Framework 5.0 on your device.
