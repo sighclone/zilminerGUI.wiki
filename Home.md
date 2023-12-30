@@ -17,25 +17,3 @@ For any other issues, feel free to raise your query in the [issues section](http
 ```diff
 !- NOTE: all files in this repository are protected by the GNU GPLv3 license.
 ```
-<br><br>
-### Donations
-
-If you like my work please consider donating!<br>
-**ZIL** - 
-```diff
-zil1fzkshmcu7ud7s2k8ct6pkffntet9700kfh8gf2
-```
-**ETH** -
-```diff
-0x34d338bD962830B4023674084331391BB7f1A1AF
-```
-**BAT** -
-```diff
-0x45D8237786246E965CCA5118e7B50A54A5d6a3c2
-```
-**BTC** -
-```diff
-bc1qmcuu68cpp2d68f09s0cenj7k5m8y3cc3vwxk2e
-```
-
-<br>
